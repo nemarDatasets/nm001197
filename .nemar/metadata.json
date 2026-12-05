@@ -1,0 +1,86 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Michihiro Osumi": {
+      "orcid": "0000-0002-4776-6463",
+      "affiliations": [
+        {
+          "name": "Kio University, Umaminaka, Koryo-cho"
+        },
+        {
+          "name": "Kio University, Umaminaka, Koryo-cho"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.33318534.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0358552",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001197",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001197",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "High-frequency stimulation–induced secondary hyperalgesia: Data in healthy adults.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.17 GB (33 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains participant-level resting-state EEG recordings from 16 healthy adults, collected to examine high-frequency electrical stimulation (HFS)-induced secondary hyperalgesia as a model of acute experimentally induced sensitization. It supports analyses of changes in spatial attention and EEG-derived network measures. Recordings were made before and after HFS (tasks: preclose, painclose) and are provided in BIDS format as BDF files.",
+  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 2048 Hz in healthy adults during resting-state conditions before and after high-frequency electrical stimulation. BDF files are unmodified apart from anonymised header fields.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "secondary hyperalgesia"
+    },
+    {
+      "term": "high-frequency stimulation"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "central sensitization"
+    },
+    {
+      "term": "Hyperalgesia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006930"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "dc429b0bd39f60fc1a5ba0fb5587a8436b421c765cc06ab57ba9beb1e66df1fc"
+}
