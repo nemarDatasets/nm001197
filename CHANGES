@@ -1,3 +1,7 @@
+1.0.2 2026-12-06
+  - Restored exact verbatim Kio University Ethics Committee quote ('University Hospital Medical Information Network...', fixing PDF hyphenation artifact 'Hos pital') in dataset_description.json and README.
+  - Documented task-preclose (pre-HFS) and task-painclose (post-HFS) eyes-closed resting EEG key and 16-participant cohort in README and *_eeg.json, set BioSemi ActiveTwo CMS/DRL reference and 60 Hz Nara mains, set DC low_cutoff to n/a in *_channels.tsv, populated participants.tsv/json from upstream data.csv, and added CC-BY-4.0 LICENSE.
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

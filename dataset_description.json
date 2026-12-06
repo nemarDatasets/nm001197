@@ -9,7 +9,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.33318534.v1",
-      "URL": "https://figshare.com/articles/dataset/High-frequency_stimulation_induced_secondary_hyperalgesia_Data_in_healthy_adults_/33318534/1"
+      "URL": "https://figshare.com/articles/dataset/High-frequency_stimulation_induced_secondary_hyperalgesia_Data_in_healthy_adults_/33318534/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -17,8 +18,11 @@
     "https://figshare.com/articles/dataset/High-frequency_stimulation_induced_secondary_hyperalgesia_Data_in_healthy_adults_/33318534/1"
   ],
   "EthicsApprovals": [
-    "The study was approved by the Ethics Committee of Kio University (No. R5-51) and registered with the University Hos pital Medical Information Network Clinical Trials Registry (UMIN000053182)."
+    "The study was approved by the Ethics Committee of Kio University (No. R5-51) and registered with the University Hospital Medical Information Network Clinical Trials Registry (UMIN000053182)."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite Osumi (2026, PLoS One, https://doi.org/10.1371/journal.pone.0358552) and the Figshare dataset (Osumi, 2026, https://doi.org/10.6084/m9.figshare.33318534.v1).",
+  "Funding": [
+    "Japan Society for the Promotion of Science (JSPS KAKENHI Grant No. 23K10442)"
+  ]
 }

@@ -1,18 +1,28 @@
 {
   "TaskName": "preclose",
-  "Manufacturer": "Biosemi",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 60,
   "SamplingFrequency": 2048.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 209.99951171875,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "10-20",
   "EEGChannelCount": 64,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 1
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Baseline eyes-closed resting-state EEG recorded prior to forearm high-frequency electrical stimulation (HFS; upstream suffix '_pre_close', Osumi, 2026).",
+  "ManufacturersModelName": "ActiveTwo",
+  "InstitutionName": "Kio University",
+  "InstitutionAddress": "Koryo-cho, Kitakatsuragi-gun, Nara, Japan",
+  "HardwareFilters": {
+    "AntiAliasingFilter": {
+      "Type": "5th order sinc low-pass",
+      "HighCutoffFrequencyHz": 417.0
+    }
+  }
 }

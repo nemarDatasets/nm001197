@@ -1,5 +1,37 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Participant identifier matching upstream id1..id16 BDF files and data.csv ID 1..16."
+  },
+  "age": {
+    "Description": "Participant age in years from upstream data.csv.",
+    "Units": "years"
+  },
+  "handedness": {
+    "Description": "Handedness assessed via Flinders Handedness Survey (all 16 participants right-handed per Osumi, 2026).",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  },
+  "hfs_intensity_ma": {
+    "Description": "Electrical current intensity delivered during forearm high-frequency stimulation (HFS) from upstream data.csv.",
+    "Units": "mA"
+  },
+  "hfs_pain_nrs": {
+    "Description": "Perceived pain intensity at the 10th HFS train on an 11-point Numerical Rating Scale (0 = no pain, 10 = most intense pain imaginable) from upstream data.csv."
+  },
+  "pinprick_pain_nrs": {
+    "Description": "Post-HFS mechanical pinprick pain sensitivity in surrounding skin on an 11-point NRS (0-10) from upstream data.csv."
+  },
+  "pre_pss_ms": {
+    "Description": "Baseline tactile temporal order judgment (TOJ) point of subjective simultaneity (PSS) prior to HFS from upstream data.csv.",
+    "Units": "ms"
+  },
+  "post_pss_ms": {
+    "Description": "Post-HFS tactile TOJ point of subjective simultaneity (PSS) from upstream data.csv.",
+    "Units": "ms"
+  },
+  "pss_shift_ms": {
+    "Description": "PSS shift index -(post_PSS - pre_PSS) from upstream data.csv.",
+    "Units": "ms"
   }
 }

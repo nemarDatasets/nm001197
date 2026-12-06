@@ -24,16 +24,6 @@
       "identifier": "10.1371/journal.pone.0358552",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001197",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001197",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
     }
   ],
   "title": "High-frequency stimulation–induced secondary hyperalgesia: Data in healthy adults.",
