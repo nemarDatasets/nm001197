@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-frequency stimulation–induced secondary hyperalgesia: Data in healthy adults.",
-  "description": "This dataset provides eyes-closed resting-state EEG from 16 healthy adults recorded before and after high-frequency electrical stimulation (HFS) of the forearm, which induces acute secondary hyperalgesia. Recordings were made with a 64-channel BioSemi ActiveTwo system. Participant-level data include HFS intensity, pain ratings, and tactile temporal-order-judgment metrics. The dataset is a BIDS-EEG conversion of the original Figshare deposit.",
-  "methods_description": "Eyes-closed resting-state EEG (nominally 3 minutes) was recorded at 2048 Hz with a 64-channel BioSemi ActiveTwo system before and after 10 trains of 100 Hz forearm high-frequency electrical stimulation. Pinprick and HFS pain ratings (NRS) and tactile temporal order judgment were also collected.",
+  "description": "This dataset contains eyes-closed resting-state EEG from 16 healthy adults recorded before and after high-frequency electrical stimulation (HFS) of the forearm, which induces acute secondary hyperalgesia. Recordings were made with a 64-channel BioSemi ActiveTwo system. Participant-level data include HFS intensity, pain ratings, and tactile temporal order judgment metrics. It is a BIDS conversion of a Figshare deposit.",
+  "methods_description": "Two eyes-closed resting-state EEG recordings of about 3 minutes each were acquired per participant with a 64-channel BioSemi ActiveTwo system at 2048 Hz. One recording was made before and one after 10 trains of 100 Hz high-frequency electrical stimulation of the forearm. Pain ratings (NRS) and tactile temporal order judgment were also collected.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,7 @@
       "term": "high-frequency stimulation"
     },
     {
-      "term": "secondary hyperalgesia"
-    },
-    {
-      "term": "resting-state EEG"
+      "term": "resting state"
     },
     {
       "term": "temporal order judgment"
@@ -68,6 +65,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Japan Society for the Promotion of Science",
+      "award_number": "23K10442",
+      "award_title": "JSPS KAKENHI"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "EEG Dataset",
   "modalities": [
@@ -79,15 +83,9 @@
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Japan Society for the Promotion of Science",
-      "award_number": "23K10442",
-      "award_title": "JSPS KAKENHI"
-    }
-  ],
-  "source_hash": "f9df789e314e04a8906a00301ad3b0d62248e355eef1a4abbc50cf0c78e40bb0"
+  "source_hash": "b310fe519233a24a901385d9f7ffb9c3186da0f904c9932f8426be003885e645"
 }
